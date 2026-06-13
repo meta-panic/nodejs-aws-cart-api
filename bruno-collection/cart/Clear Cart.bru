@@ -1,0 +1,14 @@
+meta {
+  name: Clear Cart
+  type: http
+  seq: 3
+}
+delete {
+  url: {{card_service_url}}/api/profile/cart
+  body: none
+  auth: basic
+}
+auth:basic {
+  username: testuser
+  password: password
+}

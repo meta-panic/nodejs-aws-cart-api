@@ -1,0 +1,28 @@
+meta {
+  name: Update Cart
+  type: http
+  seq: 2
+}
+
+put {
+  url: {{card_service_url}}/api/profile/cart
+  body: json
+  auth: basic
+}
+
+auth:basic {
+  username: testuser1
+  password: password
+}
+
+body:json {
+  {
+    "product": {
+      "id": "e4453bd6-9c4ce-4cc0-b302-d9f7b02db7c9",
+      "title": "Book",
+      "description": "A very interesting book",
+      "price": 101
+    },
+    "count": 2
+  }
+}
