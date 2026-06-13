@@ -1,0 +1,16 @@
+meta {
+  name: Get Cart
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{card_service_url}}/api/profile/cart
+  body: none
+  auth: basic
+}
+
+auth:basic {
+  username: testuser
+  password: passwordssasa
+}

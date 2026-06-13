@@ -1,0 +1,27 @@
+meta {
+  name: Checkout
+  type: http
+  seq: 4
+}
+
+put {
+  url: {{card_service_url}}/api/profile/cart/order
+  body: json
+  auth: basic
+}
+
+auth:basic {
+  username: testuser1
+  password: password
+}
+
+body:json {
+  {
+    "address": {
+      "firstName": "John",
+      "lastName": "Doe",
+      "address": "123 Main St",
+      "comment": "Leave at door"
+    }
+  }
+}

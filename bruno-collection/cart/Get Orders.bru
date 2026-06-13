@@ -1,0 +1,16 @@
+meta {
+  name: Get Orders
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{card_service_url}}/api/profile/cart/order
+  body: none
+  auth: basic
+}
+
+auth:basic {
+  username: testuser
+  password: password
+}
