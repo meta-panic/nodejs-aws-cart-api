@@ -6,9 +6,10 @@ import { CartModule } from './cart/cart.module';
 import { AuthModule } from './auth/auth.module';
 import { OrderModule } from './order/order.module';
 import { ConfigModule } from '@nestjs/config';
+import { DbModule } from './db/db.module';
 
 @Module({
-  imports: [AuthModule, CartModule, OrderModule, ConfigModule.forRoot()],
+  imports: [AuthModule, CartModule, OrderModule, DbModule, ConfigModule.forRoot()],
   controllers: [AppController],
   providers: [],
 })

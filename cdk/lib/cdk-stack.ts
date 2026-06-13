@@ -33,7 +33,11 @@ export class CartApiStack extends cdk.Stack {
         ],
       },
       environment: {
-        // TODO
+        PGHOST: process.env.PGHOST || '',
+        PGPORT: process.env.PGPORT || '5432',
+        PGUSER: process.env.PGUSER || '',
+        PGPASSWORD: process.env.PGPASSWORD || '',
+        PGDATABASE: process.env.PGDATABASE || '',
       },
     });
 

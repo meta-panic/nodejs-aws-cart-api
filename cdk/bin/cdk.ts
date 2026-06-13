@@ -1,4 +1,7 @@
 #!/usr/bin/env node
+import 'dotenv/config';
+import * as path from 'path';
+require('dotenv').config({ path: path.resolve(__dirname, '../../.env') });
 import * as cdk from 'aws-cdk-lib/core';
 import { CartApiStack } from '../lib/cdk-stack';
 
